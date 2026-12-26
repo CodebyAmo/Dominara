@@ -1,0 +1,1866 @@
+[
+  {
+    "_id": "IN",
+    "countryName": "India",
+    "population": 1476625576,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CN",
+    "countryName": "China",
+    "population": 1412914089,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "US",
+    "countryName": "United States",
+    "population": 349035494,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "ID",
+    "countryName": "Indonesia",
+    "population": 287886782,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PK",
+    "countryName": "Pakistan",
+    "population": 259299791,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "NG",
+    "countryName": "Nigeria",
+    "population": 242431832,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BR",
+    "countryName": "Brazil",
+    "population": 213562666,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BD",
+    "countryName": "Bangladesh",
+    "population": 177818044,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SU",
+    "countryName": "Russia",
+    "population": 143394458,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "ET",
+    "countryName": "Ethiopia",
+    "population": 138902185,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MX",
+    "countryName": "Mexico",
+    "population": 132997658,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "JP",
+    "countryName": "Japan",
+    "population": 122427731,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "EG",
+    "countryName": "Egypt",
+    "population": 120101175,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PH",
+    "countryName": "Philippines",
+    "population": 117724471,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CD",
+    "countryName": "DR Congo",
+    "population": 116452162,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "VN",
+    "countryName": "Vietnam",
+    "population": 102177431,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "IR",
+    "countryName": "Iran",
+    "population": 93168497,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TR",
+    "countryName": "Turkey",
+    "population": 87926082,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "DE",
+    "countryName": "Germany",
+    "population": 83644258,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TZ",
+    "countryName": "Tanzania",
+    "population": 72563780,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TH",
+    "countryName": "Thailand",
+    "population": 71559614,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "UK",
+    "countryName": "United Kingdom",
+    "population": 69931528,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "FX",
+    "countryName": "France",
+    "population": 66746401,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "IT",
+    "countryName": "Italy",
+    "population": 58926166,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "KE",
+    "countryName": "Kenya",
+    "population": 58636412,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MM",
+    "countryName": "Myanmar",
+    "population": 55184819,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CO",
+    "countryName": "Colombia",
+    "population": 53936226,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SD",
+    "countryName": "Sudan",
+    "population": 53282719,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "UG",
+    "countryName": "Uganda",
+    "population": 52761469,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "KR",
+    "countryName": "South Korea",
+    "population": 51600388,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "DZ",
+    "countryName": "Algeria",
+    "population": 48028334,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "IQ",
+    "countryName": "Iraq",
+    "population": 48007437,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "ES",
+    "countryName": "Spain",
+    "population": 47850793,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AR",
+    "countryName": "Argentina",
+    "population": 46003734,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AF",
+    "countryName": "Afghanistan",
+    "population": 45047069,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "YE",
+    "countryName": "Yemen",
+    "population": 42961653,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CA",
+    "countryName": "Canada",
+    "population": 40467728,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AO",
+    "countryName": "Angola",
+    "population": 40215179,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "UA",
+    "countryName": "Ukraine",
+    "population": 39535849,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MA",
+    "countryName": "Morocco",
+    "population": 38762441,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PL",
+    "countryName": "Poland",
+    "population": 37843188,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "UZ",
+    "countryName": "Uzbekistan",
+    "population": 37724223,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MZ",
+    "countryName": "Mozambique",
+    "population": 36639851,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MY",
+    "countryName": "Malaysia",
+    "population": 36385115,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GH",
+    "countryName": "Ghana",
+    "population": 35697557,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SA",
+    "countryName": "Saudi Arabia",
+    "population": 35165787,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PE",
+    "countryName": "Peru",
+    "population": 34922148,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MG",
+    "countryName": "Madagascar",
+    "population": 33522052,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CI",
+    "countryName": "Côte d'Ivoire",
+    "population": 33494346,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CM",
+    "countryName": "Cameroon",
+    "population": 30640817,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "NP",
+    "countryName": "Nepal",
+    "population": 29629410,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "NE",
+    "countryName": "Niger",
+    "population": 28814878,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "VE",
+    "countryName": "Venezuela",
+    "population": 28633711,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AU",
+    "countryName": "Australia",
+    "population": 27227096,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "KP",
+    "countryName": "North Korea",
+    "population": 26633691,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SY",
+    "countryName": "Syria",
+    "population": 26472497,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "ML",
+    "countryName": "Mali",
+    "population": 25932275,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "HV",
+    "countryName": "Burkina Faso",
+    "population": 24601700,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "LK",
+    "countryName": "Sri Lanka",
+    "population": 23348315,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TW",
+    "countryName": "Taiwan",
+    "population": 23011292,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MW",
+    "countryName": "Malawi",
+    "population": 22785535,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "ZM",
+    "countryName": "Zambia",
+    "population": 22521915,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TD",
+    "countryName": "Chad",
+    "population": 21560380,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "KZ",
+    "countryName": "Kazakhstan",
+    "population": 21083626,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SO",
+    "countryName": "Somalia",
+    "population": 20305907,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CL",
+    "countryName": "Chile",
+    "population": 19945850,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SN",
+    "countryName": "Senegal",
+    "population": 19366548,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GT",
+    "countryName": "Guatemala",
+    "population": 18967978,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "RO",
+    "countryName": "Romania",
+    "population": 18800605,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "NL",
+    "countryName": "Netherlands",
+    "population": 18448775,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "EC",
+    "countryName": "Ecuador",
+    "population": 18444506,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "KH",
+    "countryName": "Cambodia",
+    "population": 18051219,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "ZW",
+    "countryName": "Zimbabwe",
+    "population": 17273580,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GN",
+    "countryName": "Guinea",
+    "population": 15441993,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "DY",
+    "countryName": "Benin",
+    "population": 15170419,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "RW",
+    "countryName": "Rwanda",
+    "population": 14889693,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BI",
+    "countryName": "Burundi",
+    "population": 14729157,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BO",
+    "countryName": "Bolivia",
+    "population": 12749291,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SS",
+    "countryName": "South Sudan",
+    "population": 12436037,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TN",
+    "countryName": "Tunisia",
+    "population": 12415138,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "HT",
+    "countryName": "Haiti",
+    "population": 12037506,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BE",
+    "countryName": "Belgium",
+    "population": 11774642,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "DO",
+    "countryName": "Dominican Republic",
+    "population": 11609500,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "JO",
+    "countryName": "Jordan",
+    "population": 11589532,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AE",
+    "countryName": "United Arab Emirates",
+    "population": 11574682,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "HN",
+    "countryName": "Honduras",
+    "population": 11184760,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TJ",
+    "countryName": "Tajikistan",
+    "population": 10978599,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PG",
+    "countryName": "Papua New Guinea",
+    "population": 10947848,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CU",
+    "countryName": "Cuba",
+    "population": 10892659,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SE",
+    "countryName": "Sweden",
+    "population": 10701047,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CZ",
+    "countryName": "Czech Republic (Czechia)",
+    "population": 10527781,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AZ",
+    "countryName": "Azerbaijan",
+    "population": 10454855,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PT",
+    "countryName": "Portugal",
+    "population": 10395362,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TG",
+    "countryName": "Togo",
+    "population": 9930918,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GR",
+    "countryName": "Greece",
+    "population": 9897115,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "IL",
+    "countryName": "Israel",
+    "population": 9647689,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "HU",
+    "countryName": "Hungary",
+    "population": 9585818,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AT",
+    "countryName": "Austria",
+    "population": 9107266,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CH",
+    "countryName": "Switzerland",
+    "population": 9007798,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SL",
+    "countryName": "Sierra Leone",
+    "population": 8996745,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BY",
+    "countryName": "Belarus",
+    "population": 8937018,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "LA",
+    "countryName": "Laos",
+    "population": 7974017,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TM",
+    "countryName": "Turkmenistan",
+    "population": 7736632,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "LY",
+    "countryName": "Libya",
+    "population": 7539851,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "KG",
+    "countryName": "Kyrgyzstan",
+    "population": 7400465,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "HK",
+    "countryName": "Hong Kong",
+    "population": 7378602,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "NI",
+    "countryName": "Nicaragua",
+    "population": 7097329,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PY",
+    "countryName": "Paraguay",
+    "population": 7095279,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BG",
+    "countryName": "Bulgaria",
+    "population": 6667659,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "YU",
+    "countryName": "Serbia",
+    "population": 6641964,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CG",
+    "countryName": "Congo",
+    "population": 6637785,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SV",
+    "countryName": "El Salvador",
+    "population": 6391253,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "DK",
+    "countryName": "Denmark",
+    "population": 6023520,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SG",
+    "countryName": "Singapore",
+    "population": 5905748,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "LB",
+    "countryName": "Lebanon",
+    "population": 5897467,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "LR",
+    "countryName": "Liberia",
+    "population": 5853949,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CF",
+    "countryName": "Central African Republic",
+    "population": 5698984,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PS",
+    "countryName": "State of Palestine",
+    "population": 5692790,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "OM",
+    "countryName": "Oman",
+    "population": 5671458,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "NO",
+    "countryName": "Norway",
+    "population": 5652989,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "FI",
+    "countryName": "Finland",
+    "population": 5621739,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MR",
+    "countryName": "Mauritania",
+    "population": 5461319,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SK",
+    "countryName": "Slovakia",
+    "population": 5451342,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "IE",
+    "countryName": "Ireland",
+    "population": 5356950,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "NZ",
+    "countryName": "New Zealand",
+    "population": 5287479,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CR",
+    "countryName": "Costa Rica",
+    "population": 5174789,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "KW",
+    "countryName": "Kuwait",
+    "population": 5102773,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PA",
+    "countryName": "Panama",
+    "population": 4625718,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "HR",
+    "countryName": "Croatia",
+    "population": 3822345,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GE",
+    "countryName": "Georgia",
+    "population": 3804642,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "ER",
+    "countryName": "Eritrea",
+    "population": 3682669,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MN",
+    "countryName": "Mongolia",
+    "population": 3556798,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "UY",
+    "countryName": "Uruguay",
+    "population": 3382537,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PR",
+    "countryName": "Puerto Rico",
+    "population": 3222688,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "QA",
+    "countryName": "Qatar",
+    "population": 3173559,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "NA",
+    "countryName": "Namibia",
+    "population": 3153246,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BA",
+    "countryName": "Bosnia and Herzegovina",
+    "population": 3114242,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MD",
+    "countryName": "Moldova",
+    "population": 2961253,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AM",
+    "countryName": "Armenia",
+    "population": 2930915,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GM",
+    "countryName": "Gambia",
+    "population": 2884079,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "JM",
+    "countryName": "Jamaica",
+    "population": 2833403,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "LT",
+    "countryName": "Lithuania",
+    "population": 2797338,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AL",
+    "countryName": "Albania",
+    "population": 2751025,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GA",
+    "countryName": "Gabon",
+    "population": 2647399,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BW",
+    "countryName": "Botswana",
+    "population": 2603388,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "LS",
+    "countryName": "Lesotho",
+    "population": 2389336,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GW",
+    "countryName": "Guinea-Bissau",
+    "population": 2297808,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SI",
+    "countryName": "Slovenia",
+    "population": 2114573,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GQ",
+    "countryName": "Equatorial Guinea",
+    "population": 1984468,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "LV",
+    "countryName": "Latvia",
+    "population": 1835935,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MK",
+    "countryName": "North Macedonia",
+    "population": 1804063,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BH",
+    "countryName": "Bahrain",
+    "population": 1675572,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TT",
+    "countryName": "Trinidad and Tobago",
+    "population": 1513268,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TP",
+    "countryName": "Timor-Leste",
+    "population": 1436923,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CY",
+    "countryName": "Cyprus",
+    "population": 1382334,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "EE",
+    "countryName": "Estonia",
+    "population": 1331062,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SZ",
+    "countryName": "Eswatini",
+    "population": 1269859,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MU",
+    "countryName": "Mauritius",
+    "population": 1265059,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "DJ",
+    "countryName": "Djibouti",
+    "population": 1199459,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "FJ",
+    "countryName": "Fiji",
+    "population": 937282,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "KM",
+    "countryName": "Comoros",
+    "population": 899010,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "RE",
+    "countryName": "Réunion",
+    "population": 886298,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SB",
+    "countryName": "Solomon Islands",
+    "population": 858288,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GY",
+    "countryName": "Guyana",
+    "population": 840890,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BT",
+    "countryName": "Bhutan",
+    "population": 802214,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MO",
+    "countryName": "Macao",
+    "population": 723188,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "LU",
+    "countryName": "Luxembourg",
+    "population": 687448,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SR",
+    "countryName": "Suriname",
+    "population": 645256,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "ME",
+    "countryName": "Montenegro",
+    "population": 626233,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "EH",
+    "countryName": "Western Sahara",
+    "population": 610813,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MT",
+    "countryName": "Malta",
+    "population": 549011,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MV",
+    "countryName": "Maldives",
+    "population": 531517,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CV",
+    "countryName": "Cabo Verde",
+    "population": 529630,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BN",
+    "countryName": "Brunei",
+    "population": 469775,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BZ",
+    "countryName": "Belize",
+    "population": 428644,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BS",
+    "countryName": "Bahamas",
+    "population": 404628,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "IS",
+    "countryName": "Iceland",
+    "population": 402329,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GP",
+    "countryName": "Guadeloupe",
+    "population": 372453,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "YT",
+    "countryName": "Mayotte",
+    "population": 347536,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "VU",
+    "countryName": "Vanuatu",
+    "population": 342564,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MQ",
+    "countryName": "Martinique",
+    "population": 337711,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GF",
+    "countryName": "French Guiana",
+    "population": 318872,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "NC",
+    "countryName": "New Caledonia",
+    "population": 297892,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PF",
+    "countryName": "French Polynesia",
+    "population": 283076,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BB",
+    "countryName": "Barbados",
+    "population": 282724,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "ST",
+    "countryName": "Sao Tome & Principe",
+    "population": 244994,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "WS",
+    "countryName": "Samoa",
+    "population": 220528,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CW",
+    "countryName": "Curaçao",
+    "population": 185440,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "LC",
+    "countryName": "Saint Lucia",
+    "population": 180488,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GU",
+    "countryName": "Guam",
+    "population": 170185,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "KI",
+    "countryName": "Kiribati",
+    "population": 138445,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SC",
+    "countryName": "Seychelles",
+    "population": 134959,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GD",
+    "countryName": "Grenada",
+    "population": 117362,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "FM",
+    "countryName": "Micronesia",
+    "population": 114183,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AW",
+    "countryName": "Aruba",
+    "population": 108164,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TO",
+    "countryName": "Tonga",
+    "population": 103291,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "VC",
+    "countryName": "St. Vincent & Grenadines",
+    "population": 99245,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AG",
+    "countryName": "Antigua and Barbuda",
+    "population": 94626,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "IM",
+    "countryName": "Isle of Man",
+    "population": 84055,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AD",
+    "countryName": "Andorra",
+    "population": 83753,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "VI",
+    "countryName": "U.S. Virgin Islands",
+    "population": 83400,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "KY",
+    "countryName": "Cayman Islands",
+    "population": 77196,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "DM",
+    "countryName": "Dominica",
+    "population": 65511,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BM",
+    "countryName": "Bermuda",
+    "population": 64459,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "FO",
+    "countryName": "Faeroe Islands",
+    "population": 56526,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GL",
+    "countryName": "Greenland",
+    "population": 55629,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TC",
+    "countryName": "Turks and Caicos",
+    "population": 47148,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "KN",
+    "countryName": "Saint Kitts & Nevis",
+    "population": 46992,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AS",
+    "countryName": "American Samoa",
+    "population": 45319,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SX",
+    "countryName": "Sint Maarten",
+    "population": 44447,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MP",
+    "countryName": "Northern Mariana Islands",
+    "population": 42914,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "GI",
+    "countryName": "Gibraltar",
+    "population": 40867,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "LI",
+    "countryName": "Liechtenstein",
+    "population": 40368,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "VG",
+    "countryName": "British Virgin Islands",
+    "population": 39936,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MC",
+    "countryName": "Monaco",
+    "population": 38087,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MH",
+    "countryName": "Marshall Islands",
+    "population": 35075,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SM",
+    "countryName": "San Marino",
+    "population": 33605,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BQ",
+    "countryName": "Caribbean Netherlands",
+    "population": 31913,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MF",
+    "countryName": "Saint Martin",
+    "population": 23898,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PW",
+    "countryName": "Palau",
+    "population": 17614,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "AI",
+    "countryName": "Anguilla",
+    "population": 14817,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "CK",
+    "countryName": "Cook Islands",
+    "population": 12826,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "NR",
+    "countryName": "Nauru",
+    "population": 12101,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "BL",
+    "countryName": "Saint Barthelemy",
+    "population": 11550,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "WF",
+    "countryName": "Wallis & Futuna",
+    "population": 11113,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TV",
+    "countryName": "Tuvalu",
+    "population": 9362,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "PM",
+    "countryName": "Saint Pierre & Miquelon",
+    "population": 5513,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "SH",
+    "countryName": "Saint Helena",
+    "population": 5147,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "MS",
+    "countryName": "Montserrat",
+    "population": 4328,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "FK",
+    "countryName": "Falkland Islands",
+    "population": 3465,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "TK",
+    "countryName": "Tokelau",
+    "population": 2691,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "NU",
+    "countryName": "Niue",
+    "population": 1822,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  },
+  {
+    "_id": "VA",
+    "countryName": "Holy See",
+    "population": 506,
+    "populationYear": 2026,
+    "populationSource": "https://www.worldometers.info/world-population/population-by-country/",
+    "active": true
+  }
+]

@@ -1,0 +1,484 @@
+﻿@{
+    ViewData["Title"] = "Create Account | Dominara";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0" />
+
+    <title>@ViewData["Title"]</title>
+
+    <style>
+            :root {
+                --background: #080f19;
+                --panel: #111e2b;
+                --border: #2e3e4e;
+                --gold: #d8ad58;
+                --text: #f3f0e9;
+                --muted: #97a8b8;
+            }
+
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                margin: 0;
+                min-height: 100vh;
+                background: var(--background);
+                color: var(--text);
+                font-family: 'Segoe UI', Arial, sans-serif;
+            }
+
+            .page {
+                display: flex;
+                min-height: 100vh;
+            }
+
+            .story {
+                width: 52%;
+                padding: 55px 7%;
+                display: flex;
+                flex-direction: column;
+                justify-content: space-between;
+                position: relative;
+                overflow: hidden;
+                background: radial-gradient( circle at 70% 48%, rgba(216,173,88,0.12), transparent 45% ), linear-gradient(145deg, #152739, #080f19);
+            }
+
+            .brand {
+                display: inline-flex;
+                align-items: center;
+                gap: 13px;
+                color: var(--gold);
+                text-decoration: none;
+                font-weight: 800;
+                letter-spacing: 3px;
+                font-size: 23px;
+            }
+
+            .brand-mark {
+                font-size: 34px;
+            }
+
+            .eyebrow {
+                color: var(--gold);
+                text-transform: uppercase;
+                letter-spacing: 4px;
+                font-size: 11px;
+                font-weight: bold;
+            }
+
+            .story h1 {
+                font-size: clamp(46px, 6vw, 90px);
+                letter-spacing: -3px;
+                line-height: 0.97;
+                margin: 26px 0;
+                font-weight: 900;
+            }
+
+                .story h1 em {
+                    color: var(--gold);
+                    font-style: normal;
+                }
+
+            .story-description {
+                color: var(--muted);
+                font-size: 17px;
+                line-height: 1.8;
+                max-width: 460px;
+            }
+
+            .features {
+                display: flex;
+                gap: 25px;
+                flex-wrap: wrap;
+                margin-top: 40px;
+            }
+
+            .feature {
+                padding-left: 14px;
+                border-left: 2px solid var(--gold);
+            }
+
+                .feature strong {
+                    display: block;
+                    font-size: 20px;
+                }
+
+                .feature span {
+                    display: block;
+                    color: var(--muted);
+                    font-size: 11px;
+                    letter-spacing: 1px;
+                    margin-top: 5px;
+                }
+
+            .story-footer {
+                color: #697f92;
+                font-size: 11px;
+                letter-spacing: 2px;
+            }
+
+            .form-side {
+                width: 48%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                padding: 45px 30px;
+            }
+
+            .form-container {
+                width: 100%;
+                max-width: 430px;
+            }
+
+            .step {
+                color: var(--gold);
+                font-size: 12px;
+                letter-spacing: 2px;
+                font-weight: bold;
+                margin-bottom: 20px;
+            }
+
+            .form-container h2 {
+                font-size: 38px;
+                margin: 0 0 12px;
+                letter-spacing: -1px;
+            }
+
+            .form-description {
+                color: var(--muted);
+                line-height: 1.7;
+                font-size: 14px;
+                margin-bottom: 32px;
+            }
+
+            .field {
+                margin-bottom: 22px;
+            }
+
+                .field label {
+                    display: block;
+                    color: #d4dfe9;
+                    font-size: 11px;
+                    font-weight: bold;
+                    letter-spacing: 1.6px;
+                    text-transform: uppercase;
+                    margin-bottom: 10px;
+                }
+
+                .field input {
+                    width: 100%;
+                    background: #142231;
+                    border: 1px solid var(--border);
+                    border-radius: 7px;
+                    padding: 15px 16px;
+                    color: white;
+                    font-size: 15px;
+                    outline: none;
+                    transition: border-color 0.2s;
+                }
+
+                    .field input:focus {
+                        border-color: var(--gold);
+                        box-shadow: 0 0 0 3px rgba(216,173,88,0.1);
+                    }
+
+                    .field input::placeholder {
+                        color: #687d8f;
+                    }
+
+            .field-hint {
+                color: var(--muted);
+                font-size: 12px;
+                margin-top: 8px;
+            }
+
+            .password-container {
+                position: relative;
+            }
+
+                .password-container input {
+                    padding-right: 80px;
+                }
+
+            .toggle-password {
+                position: absolute;
+                right: 12px;
+                top: 50%;
+                transform: translateY(-50%);
+                background: none;
+                color: var(--gold);
+                border: none;
+                cursor: pointer;
+                font-size: 12px;
+                font-weight: bold;
+            }
+
+            .submit-button {
+                display: block;
+                width: 100%;
+                margin-top: 30px;
+                border: none;
+                border-radius: 7px;
+                padding: 17px;
+                font-size: 14px;
+                font-weight: 800;
+                letter-spacing: 1.4px;
+                background: var(--gold);
+                color: #101820;
+                cursor: pointer;
+                transition: background 0.2s;
+            }
+
+                .submit-button:hover {
+                    background: #f0c779;
+                }
+
+            .login-link {
+                text-align: center;
+                color: var(--muted);
+                font-size: 14px;
+                margin-top: 26px;
+            }
+
+                .login-link a {
+                    color: var(--gold);
+                    font-weight: 700;
+                    text-decoration: none;
+                }
+
+            .validation-errors {
+                color: #ffb4ac;
+                background: rgba(180,50,50,0.12);
+                border: 1px solid rgba(240,100,100,0.35);
+                border-radius: 7px;
+                padding: 10px 15px;
+                margin-bottom: 20px;
+                font-size: 13px;
+            }
+
+                .validation-errors:empty {
+                    display: none;
+                }
+
+            .back-link {
+                display: inline-block;
+                margin-top: 24px;
+                color: var(--muted);
+                font-size: 12px;
+                text-decoration: none;
+            }
+
+                .back-link:hover {
+                    color: var(--gold);
+                }
+
+            @@media (max-width: 850px) {
+                .page {
+                    flex-direction: column;
+                }
+
+                .story,
+                .form-side {
+                    width: 100%;
+                }
+
+                .story {
+                    padding: 30px;
+                    min-height: 300px;
+                    gap: 35px;
+                }
+
+                    .story h1 {
+                        font-size: 48px;
+                    }
+
+                .story-footer {
+                    display: none;
+                }
+
+                .form-side {
+                    padding: 45px 24px;
+                }
+            }
+    </style>
+</head>
+
+<body>
+    <main class="page">
+
+        <!-- Left: Dominara introduction -->
+        <section class="story">
+            <a href="/Play" class="brand">
+                <span class="brand-mark">♛</span>
+                DOMINARA.
+            </a>
+
+            <div>
+                <div class="eyebrow">
+                    Rise. Conquer. Rule.
+                </div>
+
+                <h1>
+                    YOUR<br />
+                    LEGACY<br />
+                    <em>BEGINS.</em>
+                </h1>
+
+                <p class="story-description">
+                    Enter a world where every decision matters.
+                    Command your nation, outsmart nine AI rivals
+                    and build an empire through strategy and conquest.
+                </p>
+
+                <div class="features">
+                    <div class="feature">
+                        <strong>10</strong>
+                        <span>NATIONS</span>
+                    </div>
+
+                    <div class="feature">
+                        <strong>9</strong>
+                        <span>AI RIVALS</span>
+                    </div>
+
+                    <div class="feature">
+                        <strong>1</strong>
+                        <span>VICTOR</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="story-footer">
+                DOMINARA / GEOPOLITICAL STRATEGY GAME
+            </div>
+        </section>
+
+        <!-- Right: Registration form -->
+        <section class="form-side">
+            <div class="form-container">
+
+                <div class="step">
+                    01 / COMMANDER REGISTRATION
+                </div>
+
+                <h2>Create your account.</h2>
+
+                <p class="form-description">
+                    Establish your commander identity to begin
+                    your campaign for world domination.
+                </p>
+
+                @Html.ValidationSummary(
+                    false,
+                    "",
+                    new { @class = "validation-errors" })
+
+                <form action="@Url.Action("Register", "Account")"
+                      method="post">
+
+                    @Html.AntiForgeryToken()
+
+                    <div class="field">
+                        <label for="displayName">
+                            Commander Name
+                        </label>
+
+                        <input id="displayName"
+                               name="displayName"
+                               type="text"
+                               maxlength="50"
+                               required
+                               autocomplete="nickname"
+                               placeholder="Enter your commander name"
+                               value="@ViewBag.DisplayName" />
+                    </div>
+
+                    <div class="field">
+                        <label for="email">
+                            Email Address
+                        </label>
+
+                        <input id="email"
+                               name="email"
+                               type="email"
+                               maxlength="254"
+                               required
+                               autocomplete="email"
+                               placeholder="commander@example.com"
+                               value="@ViewBag.Email" />
+                    </div>
+
+                    <div class="field">
+                        <label for="password">
+                            Password
+                        </label>
+
+                        <div class="password-container">
+                            <input id="password"
+                                   name="password"
+                                   type="password"
+                                   minlength="8"
+                                   maxlength="128"
+                                   required
+                                   autocomplete="new-password"
+                                   placeholder="Create a secure password" />
+
+                            <button type="button"
+                                    class="toggle-password"
+                                    id="passwordToggle"
+                                    aria-label="Show password"
+                                    aria-pressed="false">
+                                SHOW
+                            </button>
+                        </div>
+
+                        <div class="field-hint">
+                            Use at least 8 characters.
+                        </div>
+                    </div>
+
+                    <button type="submit"
+                            class="submit-button">
+                        CREATE MY ACCOUNT →
+                    </button>
+                </form>
+
+                <p class="login-link">
+                    Already have an account?
+                    <a href="@Url.Action("Login", "Account")">
+                        Sign in
+                    </a>
+                </p>
+
+                <a href="/Play" class="back-link">
+                    ← Back to Dominara
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <script>
+            const toggle = document.getElementById("passwordToggle");
+            const passwordInput = document.getElementById("password");
+
+            toggle.addEventListener("click", function () {
+                const showing = passwordInput.type === "text";
+
+                passwordInput.type = showing ? "password" : "text";
+                toggle.textContent = showing ? "SHOW" : "HIDE";
+                toggle.setAttribute(
+                    "aria-label",
+                    showing ? "Show password" : "Hide password"
+                );
+                toggle.setAttribute("aria-pressed", String(!showing));
+            });
+    </script>
+</body>
+</html>

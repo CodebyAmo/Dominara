@@ -1,0 +1,388 @@
+@model List<Dominara.Models.Country>
+@{
+    Layout = null;
+    ViewData["Title"] = "Dominara | Rise. Conquer. Rule.";
+    var signedIn = User.Identity?.IsAuthenticated == true;
+}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Dominara | Rise. Conquer. Rule.</title>
+    <link rel="stylesheet" href="~/css/dominara.css" asp-append-version="true" />
+    <style>
+            /* Onboarding styles use isolated class names so original Dominara styles remain intact. */
+            .dom-intro-actions {
+                display: flex;
+                flex-wrap: wrap;
+                align-items: center;
+                gap: 12px;
+                margin: 17px 0 19px
+            }
+
+            .dom-intro-link {
+                display: inline-flex;
+                align-items: center;
+                gap: 8px;
+                color: #f6d49a;
+                border: 1px solid #6c654f;
+                background: #1c2e3e;
+                text-decoration: none;
+                padding: 10px 14px;
+                border-radius: 8px;
+                font-size: 12px;
+                font-weight: 850;
+                letter-spacing: .5px
+            }
+
+                .dom-intro-link:hover, .dom-intro-link:focus-visible {
+                    color: #fff;
+                    background: #314459
+                }
+
+            .dom-intro-note {
+                font-size: 12px;
+                line-height: 1.6;
+                color: #b0c6d6
+            }
+
+            .dom-howto {
+                max-width: 1180px;
+                margin: 9px auto 55px;
+                padding: 0 12px;
+                scroll-margin-top: 24px
+            }
+
+            .dom-howto-head {
+                display: flex;
+                justify-content: space-between;
+                align-items: end;
+                gap: 15px;
+                flex-wrap: wrap;
+                margin-bottom: 18px
+            }
+
+            .dom-howto-kicker {
+                color: #ecc482;
+                font-size: 11px;
+                font-weight: 900;
+                letter-spacing: 1.6px;
+                margin-bottom: 5px
+            }
+
+            .dom-howto h2 {
+                font-size: clamp(25px,3vw,36px);
+                color: #fff;
+                margin: 0
+            }
+
+            .dom-howto-sub {
+                color: #b0c3d2;
+                font-size: 13px;
+                line-height: 1.7;
+                max-width: 640px;
+                margin: 8px 0 0
+            }
+
+            .dom-howto-grid {
+                display: grid;
+                grid-template-columns: repeat(3,minmax(0,1fr));
+                gap: 13px
+            }
+
+            .dom-howto-card {
+                border: 1px solid #405668;
+                background: linear-gradient(150deg,#16293b,#10202f);
+                padding: 21px;
+                border-radius: 13px;
+                min-height: 163px
+            }
+
+            .dom-howto-card-num {
+                display: block;
+                font-weight: 900;
+                font-size: 11px;
+                letter-spacing: 1.5px;
+                color: #eac27c;
+                margin-bottom: 12px
+            }
+
+            .dom-howto-card h3 {
+                color: #fff;
+                font-size: 17px;
+                margin: 0 0 10px
+            }
+
+            .dom-howto-card p {
+                font-size: 12px;
+                line-height: 1.75;
+                color: #b7cbd9;
+                margin: 0
+            }
+
+            .dom-howto-win {
+                margin-top: 16px;
+                border: 1px solid #6b6753;
+                border-radius: 12px;
+                padding: 18px 20px;
+                background: #293528;
+                color: #e6f0e6;
+                font-size: 13px;
+                line-height: 1.7
+            }
+
+                .dom-howto-win strong {
+                    color: #f6d292
+                }
+
+            .dom-howto-faq {
+                margin-top: 13px;
+                border-radius: 11px;
+                border: 1px solid #405467;
+                background: #122536;
+                padding: 16px 20px;
+                color: #d2e0e8
+            }
+
+                .dom-howto-faq summary {
+                    font-size: 13px;
+                    font-weight: 850;
+                    color: #f2d6a8;
+                    cursor: pointer
+                }
+
+                .dom-howto-faq p {
+                    font-size: 13px;
+                    line-height: 1.75;
+                    color: #b9cedb;
+                    margin: 13px 0 1px
+                }
+
+            .dom-start-explanation {
+                padding: 14px 16px;
+                margin: 15px 0 21px;
+                border-radius: 10px;
+                background: #162e3e;
+                border: 1px solid #3f6473
+            }
+
+                .dom-start-explanation strong {
+                    color: #f2d098;
+                    font-size: 12px;
+                    letter-spacing: .6px
+                }
+
+                .dom-start-explanation p {
+                    color: #bbd2de;
+                    font-size: 12px;
+                    line-height: 1.65;
+                    margin: 7px 0 0
+                }
+
+            .dom-login-gate {
+                padding: 20px;
+                border: 1px solid #5d6271;
+                border-radius: 12px;
+                background: #142b3e;
+                margin-top: 18px
+            }
+
+                .dom-login-gate h3 {
+                    color: #fff;
+                    margin: 0 0 10px;
+                    font-size: 19px
+                }
+
+                .dom-login-gate p {
+                    font-size: 13px;
+                    color: #c1d1df;
+                    line-height: 1.7;
+                    margin: 0 0 15px
+                }
+
+            .dom-login-gate-actions {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 10px
+            }
+
+                .dom-login-gate-actions a {
+                    text-decoration: none
+                }
+
+            .dom-landing-account {
+                display: flex;
+                align-items: center;
+                justify-content: flex-end;
+                flex-wrap: wrap;
+                gap: 10px
+            }
+
+                .dom-landing-account a, .dom-landing-account button {
+                    cursor: pointer;
+                    font-family: inherit;
+                    font-size: 11px;
+                    font-weight: 800;
+                    text-decoration: none;
+                    color: #f4d399;
+                    padding: 8px 12px;
+                    border-radius: 8px;
+                    border: 1px solid #526577;
+                    background: #152c3a
+                }
+
+                .dom-landing-account span {
+                    font-size: 11px;
+                    color: #d0dce6
+                }
+
+                .dom-landing-account form {
+                    margin: 0
+                }
+
+            @@media(max-width:800px) {
+                .dom-howto-grid {
+                    grid-template-columns: repeat(2,minmax(0,1fr))
+                }
+
+                .dom-howto {
+                    padding: 0 10px
+                }
+            }
+
+            @@media(max-width:560px) {
+                .dom-howto-grid {
+                    grid-template-columns: 1fr
+                }
+
+                .dom-landing-account {
+                    justify-content: flex-start
+                }
+
+                .dom-howto-card {
+                    min-height: auto
+                }
+            }
+    </style>
+</head>
+<body class="dom-body dom-landing">
+    <div class="dom-ambient dom-ambient-one"></div>
+    <div class="dom-ambient dom-ambient-two"></div>
+    <header class="dom-nav dom-wrap">
+        <a class="dom-wordmark" href="@Url.Action("Index", "Play")"><span class="dom-brand-symbol">♛</span> DOMINARA<span class="dom-brand-dot">.</span></a>
+        <div class="dom-landing-account">
+            <a href="#dom-how-to-play">? HOW TO PLAY</a>
+            @if (signedIn)
+            {
+                <span>SIGNED IN: @(User.Identity?.Name)</span>
+                <form method="post" action="@Url.Action("Logout", "Account")">
+                    @Html.AntiForgeryToken()
+                    <button type="submit">LOG OUT</button>
+                </form>
+            }
+            else
+            {
+                <a href="@Url.Action("Login", "Account")">LOG IN</a>
+                <a href="@Url.Action("Register", "Account")">REGISTER</a>
+            }
+        </div>
+    </header>
+
+    <main class="dom-wrap dom-landing-main">
+        <section class="dom-hero">
+            <div class="dom-eyebrow"><span class="dom-line"></span> STRATEGY HAS NO BORDERS</div>
+            <h1>THE WORLD<br />IS <em>YOURS</em><br />TO CONQUER.</h1>
+            <p>Choose your nation. Command your armies. Outthink nine AI rivals in a battle for global domination.</p>
+            <div class="dom-hero-pills">
+                <span>◈ 10 NATIONS</span>
+                <span>◈ 9 AI OPPONENTS</span>
+                <span>◈ ONE WINNER</span>
+            </div>
+            <div class="dom-intro-actions">
+                <a class="dom-intro-link" href="#dom-how-to-play">? LEARN HOW TO PLAY ↓</a>
+                <span class="dom-intro-note">New player? The rules take about a minute to read.</span>
+            </div>
+            <div class="dom-globe-orbit" aria-hidden="true">
+                <div class="dom-globe-grid"></div>
+                <div class="dom-globe-core">🌐</div>
+                <div class="dom-globe-mark dom-mark-a"></div>
+                <div class="dom-globe-mark dom-mark-b"></div>
+                <div class="dom-globe-mark dom-mark-c"></div>
+            </div>
+        </section>
+
+        <section class="dom-start-card" id="new-game">
+            <div class="dom-card-kicker">01 / NEW CAMPAIGN</div>
+            <h2>Your campaign begins here.</h2>
+            <p>Choose your starting country. Dominara will automatically assign a different country to each of your nine AI opponents.</p>
+            <div class="dom-start-explanation">
+                <strong>YOUR MISSION: CAPTURE ALL 10 COUNTRIES</strong>
+                <p>You choose only YOUR country. Your nine opponents and their starting countries are selected automatically. Once the game starts, attack rival countries, build your army and capture all ten territories to win.</p>
+            </div>
+            @if (signedIn)
+            {
+                <form method="post" action="@Url.Action("Create", "Play")" class="dom-form">
+                    @Html.AntiForgeryToken()
+                    <label for="displayName">YOUR COMMANDER NAME</label>
+                    <input id="displayName" type="text" name="displayName" maxlength="40" placeholder="Enter your commander name" value="@(User.Identity?.Name ?? "Commander")" required />
+                    <label for="countrySearch">FIND YOUR STARTING COUNTRY</label>
+                    <input id="countrySearch" type="search" placeholder="Search available countries..." autocomplete="off" />
+                    <label for="countryId">CHOOSE YOUR COUNTRY</label>
+                    <select id="countryId" name="countryId" required>
+                        <option value="">Select your nation</option>
+                        @foreach (var country in Model)
+                        {
+                            <option value="@country.Id">@country.CountryName</option>
+                        }
+                    </select>
+                    <p class="dom-intro-note">The list contains @Model.Count possible starting nations. Only 10 countries will appear in your campaign.</p>
+                    <div class="dom-card-info"><span>🌍 @Model.Count nations in database</span><span>⚔ Turn-based conquest</span></div>
+                    <button type="submit" class="dom-btn dom-btn-gold dom-btn-full">BEGIN CONQUEST <span>↗</span></button>
+                </form>
+            }
+            else
+            {
+                <div class="dom-login-gate">
+                    <h3>Sign in to start playing</h3>
+                    <p>Your campaign is saved to your account. Register or log in first, then return here to choose a nation.</p>
+                    <div class="dom-login-gate-actions">
+                        <a class="dom-btn dom-btn-gold" href="@Url.Action("Login", "Account")">LOG IN</a>
+                        <a class="dom-intro-link" href="@Url.Action("Register", "Account")">CREATE AN ACCOUNT</a>
+                    </div>
+                </div>
+            }
+        </section>
+    </main>
+
+    <section class="dom-wrap dom-howto" id="dom-how-to-play" aria-labelledby="dom-howto-title">
+        <div class="dom-howto-head">
+            <div>
+                <div class="dom-howto-kicker">02 / FIRST-TIME PLAYER GUIDE</div>
+                <h2 id="dom-howto-title">How to play Dominara</h2>
+                <p class="dom-howto-sub">You are one commander against nine computer-controlled rivals. Use the War Room to conquer their countries. You do not need to learn every rule before starting.</p>
+            </div>
+        </div>
+        <div class="dom-howto-grid">
+            <article class="dom-howto-card"><span class="dom-howto-card-num">STEP 01 / START</span><h3>Pick your country</h3><p>Name your commander and select one starting country. The game randomly selects the other nine countries for your AI opponents.</p></article>
+            <article class="dom-howto-card"><span class="dom-howto-card-num">STEP 02 / MAP</span><h3>Know who owns what</h3><p>Your territories are highlighted in green. The numbers show soldiers. Click any territory to see its owner and army strength.</p></article>
+            <article class="dom-howto-card"><span class="dom-howto-card-num">STEP 03 / PREPARE</span><h3>Build your army</h3><p>From Round 2, get two new soldiers for every country you own. Assign all available reinforcements before attacking.</p></article>
+            <article class="dom-howto-card"><span class="dom-howto-card-num">STEP 04 / ATTACK</span><h3>Choose an opponent</h3><p>In the War Room, choose your attacking country and any enemy target. You need at least two soldiers and can start one attack each turn.</p></article>
+            <article class="dom-howto-card"><span class="dom-howto-card-num">STEP 05 / CAPTURE</span><h3>Roll dice and conquer</h3><p>Roll battle dice until you stop or defeat the defender. If the enemy runs out of soldiers, click Claim Territory to capture the country.</p></article>
+            <article class="dom-howto-card"><span class="dom-howto-card-num">STEP 06 / REPEAT</span><h3>End turn, then conquer</h3><p>End your turn and fast-forward the AI turns. Keep attacking and capturing until you control all ten countries in the campaign.</p></article>
+        </div>
+        <div class="dom-howto-win"><strong>♛ HOW YOU WIN:</strong> When you control all 10 campaign countries, Dominara displays <strong>CAMPAIGN COMPLETE</strong> and announces the winner. The objective is not to conquer every country in the 234-country database.</div>
+        <details class="dom-howto-faq">
+            <summary>What if I cannot attack or it isn't my turn?</summary>
+            <p>During an AI turn, click Fast-forward to Your Turn. If the War Room shows reinforcements, allocate them first. If you have already attacked once this turn or have no country with at least two soldiers, use End Turn / Skip. You can transfer soldiers between countries you own to strengthen your position.</p>
+        </details>
+        <details class="dom-howto-faq">
+            <summary>Do countries need to share a border, and can I choose the nine rivals?</summary>
+            <p>No. Countries do not need to be next to each other to attack. The nine AI opponents and their starting countries are selected automatically. Your choice is the country that you begin with.</p>
+        </details>
+    </section>
+
+    <footer class="dom-footer dom-wrap"><span>DOMINARA / RISE. CONQUER. RULE.</span><span>Built with ASP.NET Core &amp; MongoDB</span></footer>
+    <script src="~/js/dominara.js" asp-append-version="true"></script>
+</body>
+</html>
